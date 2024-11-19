@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "SwipeItem",
+        "License": "MIT",
+        "License File": " LICENSE ",
+        "Version Number": "1.10.3",
+        "Owner": "",
+        "Upstream URL": "https://github.com/youzan/vant-weapp",
+        "Description": "A customized component that supports left and right sideslip"
+    }
+]
