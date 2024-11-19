@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "swipeitem",
+    "type": "har",
+    "deviceTypes": [
+      "default"
+    ]
+  }
+}
