@@ -1,5 +1,5 @@
 <div align="center">
-<h1>swipeItem4cj</h1>
+<h1>swipe-item-cj</h1>
 </div>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ## 介绍 
 
-swipeItem4cj 支持组件左侧和右侧的滑动布局。
+swipe-item-cj 支持组件左侧和右侧的滑动布局。
 
 <p align="left">
 <img src="./doc/assets/swipe_item1.gif"  width="30%">
@@ -36,7 +36,7 @@ swipeItem4cj 支持组件左侧和右侧的滑动布局。
 │          │      ├─swipe_item_layout.cj     # 左右侧滑动容器
 │          └─resources
 ├─hvigor     # 构建工具目录
-├─README.md  # swipeItem4cj 介绍及使用说明
+├─README.md  # swipe-item-cj 介绍及使用说明
 ```
 ## 接口说明
 
@@ -70,19 +70,19 @@ swipeItem4cj 支持组件左侧和右侧的滑动布局。
        ```cangjie
        import swipeitem.*
        ```
-2. 把 swipeItem4cj 作为三方库依赖引入
-    1. 目标工程把 swipeItem4cj 依赖库作为 git submodule 引入
+2. 把 swipe-item-cj 作为三方库依赖引入
+    1. 目标工程把 swipe-item-cj 依赖库作为 git submodule 引入
 
     ```
     > cd $工程根目录
     > mkdir third-party
     > cd third-party
-    > git submodule add "https://gitcode.com/Cangjie-TPC/swipeItem4cj.git"
+    > git submodule add "https://gitcode.com/Cangjie-TPC/swipe-item-cj.git"
     ```
     2. 修改自身应用 entry/src/main/cangjie 下的 cjpm.toml 文件，添加依赖
     ```toml
     [dependencies]
-        swipeitem = {path = "../../../../third-party/swipeItem4cj/swipeitem/src/main/cangjie", version = "1.0.0"}
+        swipeitem = {path = "../../../../third-party/swipe-item-cj/swipeitem/src/main/cangjie", version = "1.0.0"}
      ```
     3. 在项目中使用 swipeitem 组件
        ```cangjie

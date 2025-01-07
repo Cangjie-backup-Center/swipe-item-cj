@@ -1,8 +1,8 @@
-# swipeItem4cj 特性文档
+# swipe-item-cj 特性文档
 
 ## 介绍
 
-swipeItem4cj 支持组件左右滑动。
+swipe-item-cj 支持组件左右滑动。
 
 ## 1 左右滑动容器
 
