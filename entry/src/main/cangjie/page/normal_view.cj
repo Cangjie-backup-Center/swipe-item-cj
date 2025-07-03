@@ -3,13 +3,7 @@
  */
 package ohos_app_cangjie_entry.page
 
-import ohos.base.*
-import ohos.component.*
-import ohos.state_manage.*
 import ohos.state_macro_manage.*
-import swipeitem.*
-import ohos.prompt_action.*
-import ohos.hilog.Hilog
 
 @Entry
 @Component

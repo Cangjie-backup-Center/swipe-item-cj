@@ -3,9 +3,9 @@
 </div>
 
 <p align="center">
-<img alt="" src="https://img.shields.io/badge/release-v0.0.1-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/release-v1.0.0-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/build-pass-brightgreen" style="display: inline-block;" />
-<img alt="" src="https://img.shields.io/badge/cjc-v0.53.13-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/cjc-v1.0.0-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/cjcov-NA-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/project-open-brightgreen" style="display: inline-block;" />
 </p>
@@ -25,18 +25,18 @@ swipe-item-cj 支持组件左侧和右侧的滑动布局。
 ### 源码目录
 
 ```shell
-├─AppScope
-├─doc            # API文档和使用手册存放目录                   
-├─entry          # 示例代码文件夹                  
-├─swipeitem      # swipeItemlayout 库源目录                  
-│  └─src
-│      └─main
-│          ├─cangjie
-│          │  └─src                                     
-│          │      ├─swipe_item_layout.cj     # 左右侧滑动容器
-│          └─resources
-├─hvigor     # 构建工具目录
-├─README.md  # swipe-item-cj 介绍及使用说明
+├─ AppScope
+├─ doc            # API文档和使用手册存放目录                   
+├─ entry          # 示例代码文件夹                  
+├─ swipeitem      # swipeItemlayout 库源目录                  
+│  └─ src
+│      └─ main
+│          ├─ cangjie
+│          │  └─ src                                     
+│          │      └─ swipe_item_layout.cj     # 左右侧滑动容器
+│          └─ resources
+├─ hvigor     # 构建工具目录
+└─ README.md  # swipe-item-cj 介绍及使用说明
 ```
 ## 接口说明
 
@@ -170,9 +170,8 @@ class NormalView {
 
 在下述版本验证通过：
 
-    DevEco Studio NEXT Developer Beta2(5.0.3.906) 
-    Cangjie Support Plugin 5.0.3.906
-    Cangjie Compiler: 0.53.13 (cjnative)
+    DevEco Studio 5.1.0.828SP1
+    Cangjie Support Plugin 5.1.0.828
 
 ## 开源协议
 

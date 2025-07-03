@@ -46,8 +46,7 @@ public class SwipeItemLayout {
     private var previousX: Float64 = 0.0
 
     protected override func aboutToAppear() {
-        var screenW: Float64 = px2vp(Length(Float64(getDefaultDisplaySync().width), unitType: LengthType.px)).getOrThrow(
-            ).value
+        var screenW: Float64 = px2vp(Float64(getDefaultDisplaySync().width).px).getOrThrow().value
         this.swipeRightWidth = if (swipeRightWidth >= screenW) {
             screenW
         } else if (swipeRightWidth < 0.0) {

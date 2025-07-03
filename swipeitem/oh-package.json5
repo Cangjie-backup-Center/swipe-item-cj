@@ -1,9 +1,10 @@
 {
-  "name": "swipeitem",
+  "name": "@cangjie-tpc/swipeitem",
   "version": "1.0.0",
-  "description": "Please describe the basic information.",
+  "description": "swipe-item-cj 支持组件左侧和右侧的滑动布局。",
   "main": "",
-  "author": "",
+  "author": "cangjie-tpc",
+  "types": "./Index.d.ets",
   "license": "Apache-2.0",
   "dependencies": {
   }
